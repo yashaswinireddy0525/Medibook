@@ -1,0 +1,424 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - complementary "Main navigation" [ref=e4]:
+    - link "MediBook Reception" [ref=e5] [cursor=pointer]:
+      - /url: /
+      - img [ref=e7]
+      - generic [ref=e9]:
+        - text: MediBook
+        - generic [ref=e10]: Reception
+    - navigation [ref=e11]:
+      - paragraph [ref=e12]: Receptionist
+      - link "Live board" [ref=e13] [cursor=pointer]:
+        - /url: /reception
+        - img [ref=e14]
+        - text: Live board
+      - link "Patients" [ref=e16] [cursor=pointer]:
+        - /url: /reception/patients
+        - img [ref=e17]
+        - text: Patients
+      - link "Billing counter" [ref=e19] [cursor=pointer]:
+        - /url: /billing
+        - img [ref=e20]
+        - text: Billing counter
+      - link "Close the day" [ref=e22] [cursor=pointer]:
+        - /url: /billing/close-day
+        - img [ref=e23]
+        - text: Close the day
+    - generic [ref=e25]:
+      - generic [ref=e26]: KM
+      - generic [ref=e27]:
+        - strong [ref=e28]: Kavya Menon
+        - generic [ref=e29]: HMS-REC-0001 · Receptionist
+      - button "Log out" [ref=e30] [cursor=pointer]:
+        - img [ref=e31]
+  - main [ref=e33]:
+    - generic [ref=e34]:
+      - generic [ref=e35]:
+        - heading "Good evening, Kavya" [level=1] [ref=e36]
+        - paragraph [ref=e37]: Friday 20 November · Reception live board
+      - generic [ref=e38]:
+        - generic [ref=e39]:
+          - generic [ref=e40]: Search MRN, name or phone
+          - img
+          - searchbox "Search MRN, name or phone" [ref=e41]
+        - button "New walk-in" [ref=e42] [cursor=pointer]
+    - region "Today at a glance" [ref=e43]:
+      - generic [ref=e44]:
+        - generic [ref=e45]: Today’s appointments
+        - strong [ref=e46]: "25"
+      - generic [ref=e47]:
+        - generic [ref=e48]: Checked in
+        - strong [ref=e49]: "25"
+      - generic [ref=e50]:
+        - generic [ref=e51]: Walk-ins
+        - strong [ref=e52]: "12"
+      - generic [ref=e53]:
+        - generic [ref=e54]: Doctors available
+        - strong [ref=e55]: 1 / 10
+    - generic [ref=e56]:
+      - generic [ref=e57]:
+        - generic [ref=e58]:
+          - generic [ref=e59]:
+            - generic [ref=e60]:
+              - heading "Doctors" [level=2] [ref=e61]
+              - paragraph [ref=e62]: Status is calculated from schedules, leaves and the queue — it updates live.
+            - generic [ref=e64]: Live
+          - generic [ref=e66]:
+            - group "Filter by department" [ref=e67]:
+              - button "All departments" [pressed] [ref=e68] [cursor=pointer]
+              - button "Cardiology" [ref=e69] [cursor=pointer]
+              - button "General Medicine" [ref=e70] [cursor=pointer]
+              - button "Nutrition" [ref=e71] [cursor=pointer]
+              - button "Orthopaedics" [ref=e72] [cursor=pointer]
+            - generic [ref=e73]:
+              - button "Dr. Ananya Iyer Cardiology · Interventional cardiology In consultation Now seeing T5 Arun T. In queue 1 Next free Today · 7:15 PM" [pressed] [ref=e74] [cursor=pointer]:
+                - generic [ref=e75]:
+                  - generic [ref=e76]: AI
+                  - generic [ref=e77]:
+                    - strong [ref=e78]: Dr. Ananya Iyer
+                    - generic [ref=e79]: Cardiology · Interventional cardiology
+                  - generic [ref=e80]: In consultation
+                - generic [ref=e82]:
+                  - generic [ref=e83]:
+                    - generic [ref=e84]: Now seeing
+                    - strong [ref=e85]: T5
+                    - emphasis [ref=e86]: Arun T.
+                  - generic [ref=e87]:
+                    - generic [ref=e88]: In queue
+                    - strong [ref=e89]: "1"
+                  - generic [ref=e90]:
+                    - generic [ref=e91]: Next free
+                    - strong [ref=e92]: Today · 7:15 PM
+              - button "Dr. Arjun Mehta Cardiology · Heart failure & hypertension Off duty Now seeing — In queue 0 Next free Mon, 23 Nov · 10:00 AM" [ref=e93] [cursor=pointer]:
+                - generic [ref=e94]:
+                  - generic [ref=e95]: AM
+                  - generic [ref=e96]:
+                    - strong [ref=e97]: Dr. Arjun Mehta
+                    - generic [ref=e98]: Cardiology · Heart failure & hypertension
+                  - generic [ref=e99]: Off duty
+                - generic [ref=e101]:
+                  - generic [ref=e102]:
+                    - generic [ref=e103]: Now seeing
+                    - strong [ref=e104]: —
+                  - generic [ref=e105]:
+                    - generic [ref=e106]: In queue
+                    - strong [ref=e107]: "0"
+                  - generic [ref=e108]:
+                    - generic [ref=e109]: Next free
+                    - strong [ref=e110]: Mon, 23 Nov · 10:00 AM
+              - button "Dr. Fatima Sheikh General Medicine · Internal medicine & diabetes Off duty Now seeing — In queue 0 Next free Tomorrow · 9:00 AM" [ref=e111] [cursor=pointer]:
+                - generic [ref=e112]:
+                  - generic [ref=e113]: FS
+                  - generic [ref=e114]:
+                    - strong [ref=e115]: Dr. Fatima Sheikh
+                    - generic [ref=e116]: General Medicine · Internal medicine & diabetes
+                  - generic [ref=e117]: Off duty
+                - generic [ref=e119]:
+                  - generic [ref=e120]:
+                    - generic [ref=e121]: Now seeing
+                    - strong [ref=e122]: —
+                  - generic [ref=e123]:
+                    - generic [ref=e124]: In queue
+                    - strong [ref=e125]: "0"
+                  - generic [ref=e126]:
+                    - generic [ref=e127]: Next free
+                    - strong [ref=e128]: Tomorrow · 9:00 AM
+              - 'button "Dr. Harish Gowda General Medicine · Fevers & infectious diseases On leave On leave: Conference Now seeing — In queue 0 Next free Mon, 23 Nov · 2:00 PM" [ref=e129] [cursor=pointer]':
+                - generic [ref=e130]:
+                  - generic [ref=e131]: HG
+                  - generic [ref=e132]:
+                    - strong [ref=e133]: Dr. Harish Gowda
+                    - generic [ref=e134]: General Medicine · Fevers & infectious diseases
+                  - generic [ref=e135]: On leave
+                - generic [ref=e137]: "On leave: Conference"
+                - generic [ref=e138]:
+                  - generic [ref=e139]:
+                    - generic [ref=e140]: Now seeing
+                    - strong [ref=e141]: —
+                  - generic [ref=e142]:
+                    - generic [ref=e143]: In queue
+                    - strong [ref=e144]: "0"
+                  - generic [ref=e145]:
+                    - generic [ref=e146]: Next free
+                    - strong [ref=e147]: Mon, 23 Nov · 2:00 PM
+              - button "Dr. Karthik Rao Orthopaedics · Joints, spine & sports injuries Off duty Now seeing — In queue 0 Next free Mon, 23 Nov · 9:00 AM" [ref=e148] [cursor=pointer]:
+                - generic [ref=e149]:
+                  - generic [ref=e150]: KR
+                  - generic [ref=e151]:
+                    - strong [ref=e152]: Dr. Karthik Rao
+                    - generic [ref=e153]: Orthopaedics · Joints, spine & sports injuries
+                  - generic [ref=e154]: Off duty
+                - generic [ref=e156]:
+                  - generic [ref=e157]:
+                    - generic [ref=e158]: Now seeing
+                    - strong [ref=e159]: —
+                  - generic [ref=e160]:
+                    - generic [ref=e161]: In queue
+                    - strong [ref=e162]: "0"
+                  - generic [ref=e163]:
+                    - generic [ref=e164]: Next free
+                    - strong [ref=e165]: Mon, 23 Nov · 9:00 AM
+              - button "Dr. Nikhil Joshi Orthopaedics · Spine & sports medicine Off duty Now seeing — In queue 0 Next free Tomorrow · 11:00 AM" [ref=e166] [cursor=pointer]:
+                - generic [ref=e167]:
+                  - generic [ref=e168]: NJ
+                  - generic [ref=e169]:
+                    - strong [ref=e170]: Dr. Nikhil Joshi
+                    - generic [ref=e171]: Orthopaedics · Spine & sports medicine
+                  - generic [ref=e172]: Off duty
+                - generic [ref=e174]:
+                  - generic [ref=e175]:
+                    - generic [ref=e176]: Now seeing
+                    - strong [ref=e177]: —
+                  - generic [ref=e178]:
+                    - generic [ref=e179]: In queue
+                    - strong [ref=e180]: "0"
+                  - generic [ref=e181]:
+                    - generic [ref=e182]: Next free
+                    - strong [ref=e183]: Tomorrow · 11:00 AM
+              - button "Dr. Pooja Hegde Nutrition · Sports & weight-management nutrition Off duty Now seeing — In queue 0 Next free Mon, 23 Nov · 2:30 PM" [ref=e184] [cursor=pointer]:
+                - generic [ref=e185]:
+                  - generic [ref=e186]: PH
+                  - generic [ref=e187]:
+                    - strong [ref=e188]: Dr. Pooja Hegde
+                    - generic [ref=e189]: Nutrition · Sports & weight-management nutrition
+                  - generic [ref=e190]: Off duty
+                - generic [ref=e192]:
+                  - generic [ref=e193]:
+                    - generic [ref=e194]: Now seeing
+                    - strong [ref=e195]: —
+                  - generic [ref=e196]:
+                    - generic [ref=e197]: In queue
+                    - strong [ref=e198]: "0"
+                  - generic [ref=e199]:
+                    - generic [ref=e200]: Next free
+                    - strong [ref=e201]: Mon, 23 Nov · 2:30 PM
+              - button "Dr. Rohan Desai Cardiology · Electrophysiology & arrhythmia Off duty Now seeing — In queue 0 Next free Tomorrow · 10:20 AM" [ref=e202] [cursor=pointer]:
+                - generic [ref=e203]:
+                  - generic [ref=e204]: RD
+                  - generic [ref=e205]:
+                    - strong [ref=e206]: Dr. Rohan Desai
+                    - generic [ref=e207]: Cardiology · Electrophysiology & arrhythmia
+                  - generic [ref=e208]: Off duty
+                - generic [ref=e210]:
+                  - generic [ref=e211]:
+                    - generic [ref=e212]: Now seeing
+                    - strong [ref=e213]: —
+                  - generic [ref=e214]:
+                    - generic [ref=e215]: In queue
+                    - strong [ref=e216]: "0"
+                  - generic [ref=e217]:
+                    - generic [ref=e218]: Next free
+                    - strong [ref=e219]: Tomorrow · 10:20 AM
+              - button "Dr. Sneha Kulkarni Nutrition · Clinical nutrition & diabetes diet Off duty Now seeing — In queue 0 Next free Tomorrow · 10:00 AM" [ref=e220] [cursor=pointer]:
+                - generic [ref=e221]:
+                  - generic [ref=e222]: SK
+                  - generic [ref=e223]:
+                    - strong [ref=e224]: Dr. Sneha Kulkarni
+                    - generic [ref=e225]: Nutrition · Clinical nutrition & diabetes diet
+                  - generic [ref=e226]: Off duty
+                - generic [ref=e228]:
+                  - generic [ref=e229]:
+                    - generic [ref=e230]: Now seeing
+                    - strong [ref=e231]: —
+                  - generic [ref=e232]:
+                    - generic [ref=e233]: In queue
+                    - strong [ref=e234]: "0"
+                  - generic [ref=e235]:
+                    - generic [ref=e236]: Next free
+                    - strong [ref=e237]: Tomorrow · 10:00 AM
+              - button "Dr. Vikram Nair General Medicine · Family medicine Available Now seeing — In queue 0 Next free Today · 7:15 PM" [ref=e238] [cursor=pointer]:
+                - generic [ref=e239]:
+                  - generic [ref=e240]: VN
+                  - generic [ref=e241]:
+                    - strong [ref=e242]: Dr. Vikram Nair
+                    - generic [ref=e243]: General Medicine · Family medicine
+                  - generic [ref=e244]: Available
+                - generic [ref=e246]:
+                  - generic [ref=e247]:
+                    - generic [ref=e248]: Now seeing
+                    - strong [ref=e249]: —
+                  - generic [ref=e250]:
+                    - generic [ref=e251]: In queue
+                    - strong [ref=e252]: "0"
+                  - generic [ref=e253]:
+                    - generic [ref=e254]: Next free
+                    - strong [ref=e255]: Today · 7:15 PM
+        - generic [ref=e256]:
+          - generic [ref=e257]:
+            - generic [ref=e258]:
+              - heading "Day grid · Dr. Ananya Iyer" [level=2] [ref=e259]
+              - paragraph [ref=e260]: Today · tap a slot to book, check in, cancel or reschedule
+            - generic [ref=e262]:
+              - button "Previous day" [disabled] [ref=e263]: ‹
+              - textbox "Board date" [ref=e265]: 2026-11-20
+              - button "Next day" [ref=e266] [cursor=pointer]: ›
+          - group "Slots for Dr. Ananya Iyer" [ref=e267]:
+            - button "9:00 AM, Done, Arvind Patel · APT-000478" [ref=e268] [cursor=pointer]:
+              - strong [ref=e269]: 9:00 AM
+              - generic [ref=e270]: T1 · Arvind P.
+            - button "9:15 AM, Free" [ref=e271] [cursor=pointer]:
+              - strong [ref=e272]: 9:15 AM
+              - generic [ref=e273]: Past
+            - button "9:30 AM, Free" [ref=e274] [cursor=pointer]:
+              - strong [ref=e275]: 9:30 AM
+              - generic [ref=e276]: Past
+            - button "9:45 AM, Free" [ref=e277] [cursor=pointer]:
+              - strong [ref=e278]: 9:45 AM
+              - generic [ref=e279]: Past
+            - button "10:00 AM, Free" [ref=e280] [cursor=pointer]:
+              - strong [ref=e281]: 10:00 AM
+              - generic [ref=e282]: Past
+            - button "10:15 AM, Free" [ref=e283] [cursor=pointer]:
+              - strong [ref=e284]: 10:15 AM
+              - generic [ref=e285]: Past
+            - button "10:30 AM, Free" [ref=e286] [cursor=pointer]:
+              - strong [ref=e287]: 10:30 AM
+              - generic [ref=e288]: Past
+            - button "10:45 AM, Free" [ref=e289] [cursor=pointer]:
+              - strong [ref=e290]: 10:45 AM
+              - generic [ref=e291]: Past
+            - button "11:00 AM, Free" [ref=e292] [cursor=pointer]:
+              - strong [ref=e293]: 11:00 AM
+              - generic [ref=e294]: Past
+            - button "11:15 AM, Free" [ref=e295] [cursor=pointer]:
+              - strong [ref=e296]: 11:15 AM
+              - generic [ref=e297]: Past
+            - button "11:30 AM, Free" [ref=e298] [cursor=pointer]:
+              - strong [ref=e299]: 11:30 AM
+              - generic [ref=e300]: Past
+            - button "11:45 AM, Done, Rahul Sharma · APT-000479" [ref=e301] [cursor=pointer]:
+              - strong [ref=e302]: 11:45 AM
+              - generic [ref=e303]: T3 · Rahul S.
+            - button "12:00 PM, Free" [ref=e304] [cursor=pointer]:
+              - strong [ref=e305]: 12:00 PM
+              - generic [ref=e306]: Past
+            - button "12:15 PM, Free" [ref=e307] [cursor=pointer]:
+              - strong [ref=e308]: 12:15 PM
+              - generic [ref=e309]: Past
+            - button "12:30 PM, Free" [ref=e310] [cursor=pointer]:
+              - strong [ref=e311]: 12:30 PM
+              - generic [ref=e312]: Past
+            - button "12:45 PM, Free" [ref=e313] [cursor=pointer]:
+              - strong [ref=e314]: 12:45 PM
+              - generic [ref=e315]: Past
+            - button "4:00 PM, Free" [ref=e316] [cursor=pointer]:
+              - strong [ref=e317]: 4:00 PM
+              - generic [ref=e318]: Past
+            - button "4:15 PM, Free" [ref=e319] [cursor=pointer]:
+              - strong [ref=e320]: 4:15 PM
+              - generic [ref=e321]: Past
+            - button "4:30 PM, Free" [ref=e322] [cursor=pointer]:
+              - strong [ref=e323]: 4:30 PM
+              - generic [ref=e324]: Past
+            - button "4:45 PM, Free" [ref=e325] [cursor=pointer]:
+              - strong [ref=e326]: 4:45 PM
+              - generic [ref=e327]: Past
+            - button "5:00 PM, Free" [ref=e328] [cursor=pointer]:
+              - strong [ref=e329]: 5:00 PM
+              - generic [ref=e330]: Past
+            - button "5:15 PM, Free" [ref=e331] [cursor=pointer]:
+              - strong [ref=e332]: 5:15 PM
+              - generic [ref=e333]: Past
+            - button "5:30 PM, Free" [ref=e334] [cursor=pointer]:
+              - strong [ref=e335]: 5:30 PM
+              - generic [ref=e336]: Past
+            - button "5:45 PM, Free" [ref=e337] [cursor=pointer]:
+              - strong [ref=e338]: 5:45 PM
+              - generic [ref=e339]: Past
+            - button "6:00 PM, Free" [ref=e340] [cursor=pointer]:
+              - strong [ref=e341]: 6:00 PM
+              - generic [ref=e342]: Past
+            - button "6:15 PM, Free" [ref=e343] [cursor=pointer]:
+              - strong [ref=e344]: 6:15 PM
+              - generic [ref=e345]: Past
+            - button "6:30 PM, Free" [ref=e346] [cursor=pointer]:
+              - strong [ref=e347]: 6:30 PM
+              - generic [ref=e348]: Past
+            - button "6:45 PM, Free" [ref=e349] [cursor=pointer]:
+              - strong [ref=e350]: 6:45 PM
+              - generic [ref=e351]: Past
+            - button "7:00 PM, Free" [ref=e352] [cursor=pointer]:
+              - strong [ref=e353]: 7:00 PM
+              - generic [ref=e354]: Past
+            - button "7:15 PM, Free" [ref=e355] [cursor=pointer]:
+              - strong [ref=e356]: 7:15 PM
+              - generic [ref=e357]: Free
+            - button "7:30 PM, Checked in, Mohammed Ali · APT-000480" [ref=e358] [cursor=pointer]:
+              - strong [ref=e359]: 7:30 PM
+              - generic [ref=e360]: T4 · Mohammed A.
+            - button "7:45 PM, Free" [ref=e361] [cursor=pointer]:
+              - strong [ref=e362]: 7:45 PM
+              - generic [ref=e363]: Free
+          - paragraph [ref=e364]:
+            - generic [ref=e365]: Free
+            - generic [ref=e367]: Held
+            - generic [ref=e369]: Booked
+            - generic [ref=e371]: Checked in
+            - generic [ref=e373]: Done
+            - generic [ref=e375]: Cancelled
+      - complementary [ref=e377]:
+        - generic [ref=e378]:
+          - generic [ref=e379]:
+            - generic [ref=e380]:
+              - heading "Referrals to book" [level=2] [ref=e381]
+              - paragraph [ref=e382]: Doctors' referrals — book each with the department (or doctor) named.
+            - generic [ref=e384]: 6 to book
+          - list [ref=e385]:
+            - listitem [ref=e386]:
+              - generic [ref=e387]:
+                - strong [ref=e388]: Asha Kulkarni
+                - text: MB-2026-000027 · Dr. Ananya Iyer → Dr. Pooja Hegde, Nutrition · Wed, 18 Nov · 11:07 AM
+              - button "Book" [ref=e389] [cursor=pointer]
+            - listitem [ref=e390]:
+              - generic [ref=e391]:
+                - strong [ref=e392]: Arvind Patel
+                - text: MB-2026-000010 · Dr. Ananya Iyer → Dr. Sneha Kulkarni, Nutrition · Wed, 18 Nov · 4:16 PM
+              - button "Book" [ref=e393] [cursor=pointer]
+            - listitem [ref=e394]:
+              - generic [ref=e395]:
+                - strong [ref=e396]: Geeta Bhat
+                - text: MB-2026-000033 · Dr. Ananya Iyer → Dr. Pooja Hegde, Nutrition · Thu, 19 Nov · 9:31 AM
+              - button "Book" [ref=e397] [cursor=pointer]
+            - listitem [ref=e398]:
+              - generic [ref=e399]:
+                - strong [ref=e400]: Arvind Patel
+                - text: MB-2026-000010 · Dr. Ananya Iyer → Dr. Sneha Kulkarni, Nutrition · Today · 9:21 AM
+              - button "Book" [ref=e401] [cursor=pointer]
+            - listitem [ref=e402]:
+              - generic [ref=e403]:
+                - strong [ref=e404]: Ramesh Gupta
+                - text: MB-2026-000006 · Dr. Arjun Mehta → Dr. Sneha Kulkarni, Nutrition · Today · 11:01 AM
+              - button "Book" [ref=e405] [cursor=pointer]
+            - listitem [ref=e406]:
+              - generic [ref=e407]:
+                - strong [ref=e408]: Rahul Sharma
+                - text: MB-2026-000001 · Dr. Ananya Iyer → Dr. Pooja Hegde, Nutrition · Today · 12:08 PM
+              - button "Book" [ref=e409] [cursor=pointer]
+        - region "Now with Dr. Ananya Iyer" [ref=e410]:
+          - heading "Now with Dr. Ananya Iyer" [level=2] [ref=e411]
+          - generic [ref=e412]:
+            - generic [ref=e413]: AT
+            - generic [ref=e414]:
+              - paragraph [ref=e415]: Arun Test260020
+              - paragraph [ref=e416]: MB-2026-000041 · Walk-in
+          - generic [ref=e417]:
+            - generic [ref=e418]: Token T5
+            - generic [ref=e419]: Since 7:14 PM
+            - generic [ref=e420]: 3 seen today
+            - generic [ref=e421]: In consultation
+          - button "Mark consultation done" [ref=e423] [cursor=pointer]
+        - generic [ref=e424]:
+          - generic [ref=e426]:
+            - heading "Waiting" [level=2] [ref=e427]
+            - paragraph [ref=e428]: 1 in queue
+          - list [ref=e429]:
+            - listitem [ref=e430]:
+              - generic [ref=e431]: T4
+              - generic [ref=e432]:
+                - strong [ref=e433]: Mohammed Ali
+                - generic [ref=e434]: Booked 7:30 PM · arrived 7:21 PM
+              - generic [ref=e435]: Appointment
+```
