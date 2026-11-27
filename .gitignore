@@ -1,0 +1,25 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+coverage/
+.DS_Store
+
+# TypeScript incremental build cache
+*.tsbuildinfo
+
+# Uploaded result files (PDF / image reports), relative to /server
+server/uploads/
+
+# Database backups (npm run db:backup)
+backups/
+
+# Playwright
+test-results/
+playwright-report/
+e2e/.artifacts/
+
+# Recorded product demo (npm run demo:record)
+demo-output/

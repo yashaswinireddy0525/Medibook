@@ -1,0 +1,23 @@
+{
+  "createdAt": "2026-11-18T10:13:13.778Z",
+  "database": "medibook_hms",
+  "uploads": true,
+  "rowCounts": {
+    "users": 41,
+    "staff": 37,
+    "patients": 18,
+    "appointments": 33,
+    "visits": 12,
+    "clinical_notes": 4,
+    "orders": 3,
+    "order_results": 1,
+    "prescriptions": 1,
+    "dispensations": 2,
+    "stock_movements": 11,
+    "charges": 8,
+    "invoices": 10,
+    "payments": 1,
+    "payment_allocations": 2,
+    "audit_logs": 2359
+  }
+}
